@@ -1,15 +1,14 @@
 Reflexión sobre seguimiento comunitario – Semana 3 Día 3
 
-Nombre del estudiante:
-Fecha:
-Nombre de la rama:
+Nombre del estudiante: Valery Tatiana Masmela Gutierrez
+Fecha: 01/05/2026
+Nombre de la rama: valery_masmela
 
 Escribe una reflexión de 6 a 8 líneas respondiendo:
 
 ¿Por qué una comunidad necesita repetir procesos de revisión, seguimiento y verificación para tomar mejores decisiones?
 
 En tu respuesta menciona al menos dos de estas ideas:
-
 - seguimiento ciudadano
 - revisión de información
 - confianza comunitaria
@@ -19,3 +18,4 @@ En tu respuesta menciona al menos dos de estas ideas:
 - responsabilidad digital
 
 Respuesta:
+Repetir continuamente los procesos de revisión es indispensable porque la realidad es cambiante y exige un control constante. A través de un seguimiento ciudadano firme, la comunidad puede garantizar que las propuestas no solo se escuchen, sino que se ejecuten con verdadera transparencia a lo largo del tiempo. Además, al aplicar una constante revisión de información en cada etapa del proceso, se fortalece la prevención de desinformación, asegurando que las decisiones se basen en datos reales. Este ciclo repetitivo (como un "while") es lo que en última instancia cimenta la confianza comunitaria y motiva a las personas a mantener una participación sostenida.
